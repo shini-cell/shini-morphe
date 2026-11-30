@@ -1,3 +1,9 @@
+## [1.4.1-dev.1](https://github.com/shini-cell/shini-morphe/compare/v1.4.0...v1.4.1-dev.1) (2026-11-30)
+
+### 🐛 Bug Fixes
+
+* **citymapper:** format Live Update status bar chip text across all modes ([5fa5f4c](https://github.com/shini-cell/shini-morphe/commit/5fa5f4ce2d7bbbe83cf6e30386927e51cc8e100e))
+
 ## [1.4.0](https://github.com/shini-cell/shini-morphe/compare/v1.3.2...v1.4.0) (2026-11-30)
 
 ### 🐛 Bug Fixes
