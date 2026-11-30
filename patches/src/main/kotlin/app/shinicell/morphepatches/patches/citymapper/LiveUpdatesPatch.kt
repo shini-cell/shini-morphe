@@ -1,12 +1,13 @@
 package app.shinicell.morphepatches.patches.citymapper
 
 import app.morphe.patcher.Fingerprint
-import app.morphe.patcher.checkCast
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
+import app.morphe.patcher.fieldAccess
 import app.morphe.patcher.methodCall
 import app.morphe.patcher.patch.bytecodePatch
 import app.shinicell.morphepatches.patches.shared.Constants.COMPATIBILITY_CITYMAPPER
 import com.android.tools.smali.dexlib2.AccessFlags
+import com.android.tools.smali.dexlib2.Opcode
 
 internal object FamiliarFlagInitFingerprint : Fingerprint(
     accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.CONSTRUCTOR),
@@ -26,7 +27,11 @@ internal class FamiliarLiveUpdateEnabledFingerprint(
     returnType = "Z",
     parameters = emptyList(),
     filters = listOf(
-        checkCast(familiarFlagClass),
+        fieldAccess(
+            definingClass = familiarFlagClass,
+            type = "[Lkotlin/reflect/KProperty;",
+            opcode = Opcode.SGET_OBJECT,
+        ),
         methodCall(
             definingClass = "Ljava/lang/Boolean;",
             name = "booleanValue",
