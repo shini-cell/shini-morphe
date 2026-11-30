@@ -1,3 +1,9 @@
+## [1.4.0-dev.3](https://github.com/shini-cell/shini-morphe/compare/v1.4.0-dev.2...v1.4.0-dev.3) (2026-11-30)
+
+### 🐛 Bug Fixes
+
+* **citymapper:** restrict target compatibility to 11.63 ([8fc5b6d](https://github.com/shini-cell/shini-morphe/commit/8fc5b6df5b5d98b831cf9941cf3d35810b82b878))
+
 ## [1.4.0-dev.2](https://github.com/shini-cell/shini-morphe/compare/v1.4.0-dev.1...v1.4.0-dev.2) (2026-11-30)
 
 ### 🐛 Bug Fixes
