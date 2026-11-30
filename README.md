@@ -5,7 +5,7 @@ Custom patches for Morphe.
 ## Patches
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.4.0-dev.3](https://github.com/shini-cell/shini-morphe/releases/tag/v1.4.0-dev.3)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;2 patches total
+> **[v1.4.0-dev.4](https://github.com/shini-cell/shini-morphe/releases/tag/v1.4.0-dev.4)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;2 patches total
 <details open>
 <summary>📦 Nagram XF&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
@@ -27,7 +27,7 @@ Custom patches for Morphe.
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
-| [Enable Live Updates](#enable-live-updates) | Forces Citymapper's familiar GO trip notification to use its built-in Android 16 Live Updates pipeline. |  |
+| [Enable Live Updates](#enable-live-updates) | Forces Citymapper's familiar GO trip notification to use Android 16 Live Updates and formats status bar chip text across all travel modes. |  |
 
 </details>
 
