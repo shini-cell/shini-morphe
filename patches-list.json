@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.4.0-dev.1",
+  "version": "1.4.0-dev.2",
   "patches": [
     {
       "name": "Custom branding",
@@ -98,19 +98,8 @@
           "signatures": null,
           "targets": [
             {
-              "version": "11.63",
-              "versionCodes": {
-                "ARM64_V8A": 1163010
-              },
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "11.59.3",
-              "versionCodes": {
-                "ARM64_V8A": 1159070
-              },
+              "version": null,
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null

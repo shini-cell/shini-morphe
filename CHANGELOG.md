@@ -1,3 +1,9 @@
+## [1.4.0-dev.2](https://github.com/shini-cell/shini-morphe/compare/v1.4.0-dev.1...v1.4.0-dev.2) (2026-11-30)
+
+### 🐛 Bug Fixes
+
+* **citymapper:** match flag reader via fieldAccess and support all versions ([2a7ea67](https://github.com/shini-cell/shini-morphe/commit/2a7ea678f194bf9974807216a835ef5539b07bef))
+
 ## [1.4.0-dev.1](https://github.com/shini-cell/shini-morphe/compare/v1.3.1...v1.4.0-dev.1) (2026-11-30)
 
 ### 🐛 Bug Fixes
