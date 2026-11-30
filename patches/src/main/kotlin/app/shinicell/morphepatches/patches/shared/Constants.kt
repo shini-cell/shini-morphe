@@ -3,6 +3,7 @@ package app.shinicell.morphepatches.patches.shared
 import app.morphe.patcher.patch.ApkFileType
 import app.morphe.patcher.patch.AppTarget
 import app.morphe.patcher.patch.Compatibility
+import app.morphe.patcher.patch.SupportedAbi
 
 object Constants {
     val COMPATIBILITY_CITYMAPPER = Compatibility(
@@ -10,7 +11,12 @@ object Constants {
         packageName = "com.citymapper.app.release",
         apkFileType = ApkFileType.APKM,
         appIconColor = 0x00C89B,
-        targets = listOf(AppTarget(version = null)),
+        targets = listOf(
+            AppTarget(
+                version = "11.63",
+                versionCodes = mapOf(SupportedAbi.ARM64_V8A to 1163010),
+            ),
+        ),
     )
 
     val COMPATIBILITY_NAGRAM_XF = Compatibility(
